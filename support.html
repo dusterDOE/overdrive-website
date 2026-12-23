@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support | OVERDRIVE VR</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0d10;
+  color: #eeeeee;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 24px 7%;
+  border-bottom: 1px solid #303030;
+}
+.logo {
+  color: #ffdc00;
+  font-size: 25px;
+  font-weight: 900;
+  font-style: italic;
+}
+nav a {
+  color: #cccccc;
+  text-decoration: none;
+  margin-left: 20px;
+}
+nav a:hover {
+  color: #ffdc00;
+}
+.hero {
+  padding: 110px 7%;
+  background: radial-gradient(ellipse at right,
+    #39310a, #111318 50%, #0b0d10 80%);
+}
+.hero h1 {
+  font-size: clamp(48px, 10vw, 120px);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.06em;
+  color: #ffdc00;
+  margin: 0;
+}
+.hero h2 {
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+p {
+  color: #b8b8b8;
+  line-height: 1.7;
+}
+.hero p {
+  max-width: 620px;
+}
+.button {
+  display: inline-block;
+  background: #ffdc00;
+  color: #000;
+  padding: 16px 24px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 16px;
+}
+.button:hover {
+  background: white;
+}
+section {
+  padding: 65px 7%;
+}
+section h2 {
+  color: #ffdc00;
+  font-size: 30px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: #15181d;
+  border: 1px solid #303030;
+  border-top: 3px solid #ffdc00;
+  padding: 25px;
+}
+.card h3 {
+  margin-top: 0;
+}
+footer {
+  border-top: 1px solid #303030;
+  padding: 30px 7%;
+  color: #888;
+  font-size: 14px;
+}
+@media(max-width:600px) {
+  nav {
+    padding-top: 16px;
+  }
+  nav a {
+    margin: 0 15px 0 0;
+  }
+  .hero {
+    padding: 75px 7%;
+  }
+}
+
+.support-main{max-width:900px;margin:auto;padding:64px 7% 80px}
+.support-main h1{font-size:clamp(36px,7vw,64px);color:#ffdc00;margin:0 0 16px}
+.support-main h2{color:#ffdc00;font-size:24px;margin:40px 0 12px}
+.support-main li{line-height:1.8;color:#d1d1d1;margin-bottom:6px}
+.notice{border-left:3px solid #ffdc00;background:#15181d;padding:16px 20px;margin:24px 0}
+a:focus-visible{outline:2px solid #ffdc00;outline-offset:4px}
+</style>
+</head>
+<body>
+<header><div class="logo">OVERDRIVE VR</div><nav><a href="index.html">Home</a><a href="index.html#playtest">Playtest</a><a href="support.html" aria-current="page">Support</a></nav></header>
+<main class="support-main">
+<h1>Player support</h1>
+<p>OVERDRIVE is in active development. Here is how to troubleshoot common problems and prepare useful feedback.</p>
+<h2>Get help</h2>
+<p>If you are already part of the OVERDRIVE Discord community, follow its posted support and feedback instructions. A public support link is not listed here yet.</p>
+<h2>Report a bug</h2>
+<p>Include only the information needed to reproduce the issue:</p>
+<ul><li>Game version and headset model.</li><li>The map or menu where the issue happened.</li><li>What you expected and what actually happened.</li><li>Whether the issue happens consistently or only once.</li></ul>
+<div class="notice">Do not post passwords, account tokens, personal contact details, or private player information in a public report.</div>
+<h2>Common issues</h2>
+<div class="cards">
+<article class="card"><h3>Audio and microphone</h3><p>Check the in-game audio settings and your device's permitted microphone settings. Test whether music and sound effects are affected separately.</p></article>
+<article class="card"><h3>Multiplayer and loading</h3><p>Check your connection and note the error message or loading screen. If a match fails to load, record the game version and mode.</p></article>
+<article class="card"><h3>Cosmetics and progression</h3><p>Note which skin or title is affected and whether the issue appears after restarting or changing matches.</p></article>
+</div>
+<h2>Player safety and privacy</h2>
+<p>Use available in-game or platform safety controls to mute, block or report unwanted interactions. The game's privacy policy is still being prepared and verified.</p>
+<a class="button" href="index.html">BACK TO OVERDRIVE</a>
+</main>
+<footer><p>OVERDRIVE VR — In Development</p></footer>
+</body>
+</html>
