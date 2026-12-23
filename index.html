@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OVERDRIVE VR | Official Website</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0d10;
+  color: #eeeeee;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 24px 7%;
+  border-bottom: 1px solid #303030;
+}
+.logo {
+  color: #ffdc00;
+  font-size: 25px;
+  font-weight: 900;
+  font-style: italic;
+}
+nav a {
+  color: #cccccc;
+  text-decoration: none;
+  margin-left: 20px;
+}
+nav a:hover {
+  color: #ffdc00;
+}
+.hero {
+  padding: 110px 7%;
+  background: radial-gradient(ellipse at right,
+    #39310a, #111318 50%, #0b0d10 80%);
+}
+.hero h1 {
+  font-size: clamp(48px, 10vw, 120px);
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: -0.06em;
+  color: #ffdc00;
+  margin: 0;
+}
+.hero h2 {
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+p {
+  color: #b8b8b8;
+  line-height: 1.7;
+}
+.hero p {
+  max-width: 620px;
+}
+.button {
+  display: inline-block;
+  background: #ffdc00;
+  color: #000;
+  padding: 16px 24px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 16px;
+}
+.button:hover {
+  background: white;
+}
+section {
+  padding: 65px 7%;
+}
+section h2 {
+  color: #ffdc00;
+  font-size: 30px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: #15181d;
+  border: 1px solid #303030;
+  border-top: 3px solid #ffdc00;
+  padding: 25px;
+}
+.card h3 {
+  margin-top: 0;
+}
+footer {
+  border-top: 1px solid #303030;
+  padding: 30px 7%;
+  color: #888;
+  font-size: 14px;
+}
+@media(max-width:600px) {
+  nav {
+    padding-top: 16px;
+  }
+  nav a {
+    margin: 0 15px 0 0;
+  }
+  .hero {
+    padding: 75px 7%;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OVERDRIVE VR</div>
+  <nav>
+    <a href="#game">Game</a>
+    <a href="#playtest">Playtest</a>
+    <a href="#credits">Credits</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero">
+  <h1>OVERDRIVE</h1>
+  <h2>PUSH YOUR LIMITS. BREAK THE SYSTEM.</h2>
+  <p>
+    Enter a competitive cyberpunk VR arena.
+    Customize your cyberware, master your movement
+    and compete across futuristic environments.
+    Every implant comes at a cost.
+  </p>
+  <a class="button" href="#playtest">CLOSED ALPHA</a>
+</div>
+
+<section id="game">
+  <h2>THE GAME</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>CYBERWARE</h3>
+      <p>Customize your abilities and manage your neural strain.</p>
+    </article>
+    <article class="card">
+      <h3>MULTIPLAYER</h3>
+      <p>Compete in futuristic arenas with public and private matches.</p>
+    </article>
+    <article class="card">
+      <h3>PROGRESSION</h3>
+      <p>Earn levels and unlock exclusive cosmetic skins.</p>
+    </article>
+    <article class="card">
+      <h3>THE BOSS</h3>
+      <p>Take on BERSERKER, a powerful cybernetic boss.</p>
+    </article>
+  </div>
+</section>
+
+<section id="playtest">
+  <h2>CLOSED ALPHA PLAYTEST</h2>
+  <p>Scheduled for December 26, 2026.</p>
+  <p>7:00 AM – 7:00 PM MST.</p>
+  <p>Access is limited to approved testers. OVERDRIVE is currently in active development.</p>
+</section>
+
+<section id="credits">
+  <h2>CREDITS</h2>
+  <p>Development — OVERDRIVE DEV</p>
+  <p>Soundtrack contributor — philonic</p>
+</section>
+
+</main>
+
+<footer>
+  <p>OVERDRIVE VR — In Development</p>
+  <p>Privacy policy and support information are being prepared.</p>
+</footer>
+
+</body>
+</html>
